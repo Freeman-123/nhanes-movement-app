@@ -1,5 +1,3 @@
-install.packages(c("plotly", "DT"))
-
 library(shiny)
 library(bslib)
 library(dplyr)
